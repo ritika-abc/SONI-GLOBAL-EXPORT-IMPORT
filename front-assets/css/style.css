@@ -3375,13 +3375,17 @@ background-attachment: fixed;
     text-align: justify;
 }
 
-
 @media screen and (max-width:768px) {
-    video{
+    .ag-vid{
         height: 200px;
-        object-fit: contain !important;
+        object-fit: contain ;
         object-position: top;
     }
+    
+.vid{
+    object-fit:  cover !important;
+}
+
 }
 
 .divisions-section .division-head .div-arrow {
