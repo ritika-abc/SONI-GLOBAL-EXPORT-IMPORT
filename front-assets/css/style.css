@@ -16,7 +16,7 @@ a {
 }
 
 .bg-light-butter {
-    background: rgba(255, 237, 195, 1);
+    background: rgb(255, 255, 255);
 }
 
 /* Our Outlets Section */
@@ -217,8 +217,10 @@ header .top-menu .nav-link {
 
 .banner-bg {
     padding-top: 60px;
-    background: #EDCA80;
-    background: linear-gradient(102deg, rgba(237, 202, 128, 1) 0%, rgba(203, 145, 14, 1) 100%);
+ 
+    background:linear-gradient(102deg, rgb(112 209 50) 0%, rgb(52 113 14) 100%);
+    /* background: #EDCA80;
+    background: linear-gradient(102deg, rgba(237, 202, 128, 1) 0%, rgba(203, 145, 14, 1) 100%); */
 }
 
 .banner-bg::before {
@@ -625,9 +627,8 @@ header .top-menu .nav-link {
 
 .home-about {
     position: relative;
-    background: #F1DFA0;
-    background: linear-gradient(162deg, rgba(241, 223, 160, 1) 0%, rgba(241, 223, 160, 1) 53%, rgba(234, 207, 92, 1) 100%);
-}
+    background: #ffffff;
+ }
 
 .home-about h6 {
     color: #000;
@@ -720,7 +721,7 @@ header .top-menu .nav-link {
 }
 
 .product-card {
-    background: rgba(255, 230, 143, 1);
+    background: rgb(255, 255, 255);
     border-radius: 24px;
     padding: 20px;
     color: #000;
@@ -1033,7 +1034,8 @@ height: 160px;  */
 }
 
 .bg-light-yellow {
-    background: rgba(254, 255, 219, 1);
+    background-color: white;
+    /* background: linear-gradient(109.6deg, #1e4d0024 11.2%, rgb(112 209 50) 91.7%); */
 }
 
 /* Customer Reviews Section */
@@ -3196,7 +3198,7 @@ background-attachment: fixed;
 }
 
 .ad-banner {
-    background: #f1df9f;
+    background: #ffffff;
 }
 
 .ad-banner .carousel {
